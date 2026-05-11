@@ -1,4 +1,6 @@
 ## Hi there 👋
+<img width="230" height="230" alt="image" src="https://github.com/user-attachments/assets/482165fa-7b4b-4879-890d-b8fe44340206" />
+
 
 <!--
 **maahnoor-13/maahnoor-13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
